@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ServiceCraft — Trusted Local Services</title>
+  <meta name="description" content="Fast, friendly local service. Contact ServiceCraft for appointments, quotes and more." />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- favicon (optional) -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.png" alt="ServiceCraft logo" class="logo"/>
+        <span class="brand-name">ServiceCraft</span>
+      </div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact" class="btn btn-cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Trusted local service — Fast & Reliable</h1>
+          <p class="lead">Professional service in your neighborhood. Book today — same-week appointments available.</p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">Get a Quote</a>
+            <a href="#services" class="btn btn-outline">Our Services</a>
+          </div>
+          <ul class="trust">
+            <li>✅ 4.9★ average rating</li>
+            <li>✅ 1000+ happy customers</li>
+            <li>✅ Service warranty included</li>
+          </ul>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero.jpg" alt="Professional local service" />
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p class="section-sub">Quality service tailored for local customers.</p>
+        <div class="grid services-grid">
+          <article class="card">
+            <img src="assets/service1.jpg" alt="Service 1"/>
+            <h3>Service One</h3>
+            <p>Short benefit-driven line describing the service.</p>
+          </article>
+          <div class="grid services-grid">
+  <article class="card">
+    <img src="assets/service1.jpg" alt="Quick Service"/>
+    <h3>Fast On-Site Service</h3>
+    <p>Quick and reliable service delivered at your location with guaranteed satisfaction.</p>
+  </article>
+
+  <article class="card">
+    <img src="assets/service2.jpg" alt="Professional Work"/>
+    <h3>Trusted Professionals</h3>
+    <p>Experienced, trained and background-verified technicians for complete peace of mind.</p>
+  </article>
+
+  <article class="card">
+    <img src="assets/service3.jpg" alt="Affordable Pricing"/>
+    <h3>Affordable Pricing</h3>
+    <p>Transparent pricing with no hidden charges. Get the best value for your money.</p>
+  </article>
+</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about-inner">
+        <div>
+          <h2>About ServiceCraft</h2>
+          <p>Family-owned, serving the local community since 2016. Our technicians are background-checked and insured.</p>
+          <ul>
+            <li>Licensed professionals</li>
+            <li>Transparent pricing</li>
+            <li>Same-week appointments</li>
+          </ul>
+        </div>
+        <img src="assets/team.jpg" alt="Team photo" />
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <h2>Gallery</h2>
+        <div class="grid gallery-grid">
+<div class="grid gallery-grid">
+  <img src="assets/thumb1.jpg" alt="Work Example 1"/>
+  <img src="assets/thumb2.jpg" alt="Work Example 2"/>
+  <img src="assets/thumb3.jpg" alt="Work Example 3"/>
+  <img src="assets/thumb4.jpg" alt="Work Example 4"/>
+  <img src="assets/service1.jpg" alt="Service Example"/>
+  <img src="assets/service2.jpg" alt="Service Example"/>
+</div>
+        </div>
+      </div>
+    </section>
+<section class="section testimonials">
+  <div class="container">
+    <h2>What Our Customers Say</h2>
+
+    <div class="grid testimonials-grid">
+      <div class="testimonial-card">
+        <p>"Great experience! Fast service and polite staff. Highly recommended."</p>
+        <h4>- Rohan M.</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"Affordable and reliable. They solved my issue the same day."</p>
+        <h4>- Priya K.</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"Professional team and great quality work. Will book again."</p>
+        <h4>- Aarav S.</h4>
+      </div>
+    </div>
+  </div>
+</section>
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <div class="contact-card">
+          <h2>Contact Us</h2>
+          <p>Quick responses — call or message us.</p>
+          <p class="big-phone"><a href="tel:+911234567890">+91 12345 67890</a></p>
+
+          <form id="contactForm" action="#" onsubmit="handleForm(event)">
+            <label>
+              Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Phone or Email
+              <input type="text" name="contact" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4"></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <a href="mailto:info@ServiceCraft.example" class="btn btn-outline">Email Us</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="map-card">
+          <h3>Find us</h3>
+          <div class="map-placeholder">Google Map embed (replace with iframe)</div>
+          <p class="small">Serving: Your City, Nearby Areas</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> ServiceCraft — Trusted local service</p>
+      <nav class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#services">Services</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleForm(e) {
+      e.preventDefault();
+      const form = e.target;
+      const data = new FormData(form);
+      // Simple client-side submission: convert to mailto or show message
+      alert('Thanks! We received your message. Call the business for faster response.');
+      form.reset();
+    }
+
+    // mobile nav
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+    navToggle && navToggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
